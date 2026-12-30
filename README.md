@@ -1,12 +1,12 @@
 # Gideon Muchina
 
-**Software developer and Head of Technical Support at [ISPMan](https://ispman.tech) (exPivot), Nairobi.**
+**Software developer and network engineer based in Nairobi, Kenya.**
 
 I build and support a billing and network-management platform used by internet service providers in East Africa. My work sits where the code meets the network: Elixir/Phoenix on one side, MikroTik routers, RADIUS and WireGuard on the other.
 
 ## What I work on
 
-Most of my work is in private company repositories, so the contribution graph says more than the repo list. Recent things I shipped:
+Most of my work is in private repositories, so the contribution graph says more than the repo list. Recent things I shipped:
 
 - **Payment gateway integrations** — Pesapal hosted checkout (M-Pesa, Airtel Money, cards) and PalmPesa, end to end: webhook handling, the provider settings in the ISP dashboard, and the checkout in the customer hotspot portal.
 - **SMS billing and delivery** — per-country SMS pricing, routing Kenyan numbers to a local vendor for verification, and surfacing real vendor errors instead of generic failures.
